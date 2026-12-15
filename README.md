@@ -17,11 +17,21 @@ npm install
 
 ## Run the project
 
+### With Herd (recommended)
+
+Herd already serves the app at http://example-app.test, with no command needed. Only Vite must be running for CSS/JS:
+
+```bash
+npm run dev
+```
+
+### Without Herd
+
 ```bash
 composer run dev
 ```
 
-Starts the web server, queue worker, log viewer (Pail) and Vite together. Open http://localhost:8000.
+Starts the web server (http://localhost:8000), queue worker, log viewer (Pail) and Vite together.
 
 To run only the web server:
 
@@ -29,6 +39,8 @@ To run only the web server:
 php artisan serve
 npm run dev          # in a second terminal, for CSS/JS
 ```
+
+Use either Herd or `artisan serve`, not both. Vite (http://localhost:5173) is not a page to open: Laravel loads assets from it.
 
 ## Database
 
