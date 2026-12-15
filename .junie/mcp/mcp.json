@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/Users/nadirhussain/Library/Application Support/Herd/bin/php82",
+            "args": [
+                "/Users/nadirhussain/surface-srl/example-app/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
